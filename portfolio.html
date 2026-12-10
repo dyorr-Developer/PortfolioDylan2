@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+
+</head>
+<body>
+    <header class="header">
+        <a href="#"class="logo">About Me</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#education" class="nav" >Education</a>
+            <a href="#hobbies" class="nav" >Hobbies</a>
+        </nav>
+        <a href="#contactme" class="contact" >Contact</a>
+    </header>
+
+
+    <main>
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="images/pic.png" alt="">
+        </div>
+        <div class="home-content">
+            <h1>Hi, <br> I'm <span>Dylan Oddil</span> </h1>
+            <h3 class="typing-text">I'm a student studying in APU.</h3>
+            <p>I am focused on building my knowledge and gaining valuable experience. I believe in teamwork, and personal growth. My goal is to apply what I learn into the real-world and continuously improving both personally and academically..</p>
+
+        </div>
+
+    </section>
+<hr>
+    <section class="education" id="education">
+        <h1>Education</h1>
+
+        <div class="images">
+            <div class="school">
+                <div class="logo-box"><img src="images/qdees.png" title="QDEES" alt=""></div>
+                <h3>QDEES</h3>
+                <p class="years">2010 - 2013</p>
+            </div>
+            <div class="school">
+                <div class="logo-box"><img src="images/batu.png" title="SMK BATU UNJUR" alt=""></div>
+                <h3>SMK Batu Unjur</h3>
+                <p class="years">2014 - 2024</p>
+            </div>
+            <div class="school">
+                <div class="logo-box"><img src="images/apu.png" title="ASIA PACIFIC UNIVERSITY" alt=""></div>
+                <h3>Asia Pacific University</h3>
+                <p class="years">2024 - 2030</p>
+            </div>
+        </div>
+    </section>
+<hr>
+    <section class="hobbies" id="hobbies">
+        <h1>Hobbies</h1>
+
+        <div class="hobby-list">
+            <div class="hobby">
+                <h3>Gaming</h3>
+                <p>I enjoy playing stratergy & team based games as it helps sharpen my problem solving skills, and quick decision making.</p>
+            </div>
+            <div class="hobby">
+                <h3>Socializing</h3>
+                <p>I hang out with my friends through sports and group outings as it keeps me energized and connected when we are together. </p>
+            </div>
+            <div class="hobby">
+                <h3>Family Time</h3>
+                <p>I like spending quality time with my family as i feel relaxed and connected to other family members,</p>
+            </div>
+        </div>
+    </section>
+<hr>
+    <section class="contactme" id="contactme">
+
+        <!-- each box opens the main page of that website in a new tab -->
+        <div class="contact-info">
+            <h1>Contact Me</h1>
+            <p class="subtitle">You can contact me through any of these platforms.</p>
+
+            <div class="links">
+                <a href="https://mail.google.com" class="link" target="_blank">
+                    <span class="ico"><img src="images/gmail.png" alt=""></span>
+                    <span class="label">Email</span>
+                </a>
+                <a href="https://www.linkedin.com" class="link" target="_blank">
+                    <span class="ico"><img src="images/linked.in.png" alt=""></span>
+                    <span class="label">LinkedIn</span>
+                </a>
+                <a href="https://www.instagram.com" class="link" target="_blank">
+                    <span class="ico"><img src="images/insta.png" alt=""></span>
+                    <span class="label">Instagram</span>
+                </a>
+                <a href="https://twitter.com" class="link" target="_blank">
+                    <span class="ico"><img src="images/twitter.png" alt=""></span>
+                    <span class="label">Twitter</span>
+                </a>
+            </div>
+        </div>
+
+    </section>
+    </main>
+
+    <script>
+        var menuLinks = document.querySelectorAll(".navbar a");
+        var sections = document.querySelectorAll("main section");
+
+        window.addEventListener("scroll", function(){
+            var current = "home";
+            for(var i = 0; i < sections.length; i++){
+                if(window.scrollY + 140 >= sections[i].offsetTop){
+                    current = sections[i].id;
+                }
+            }
+            for(var j = 0; j < menuLinks.length; j++){
+                menuLinks[j].classList.remove("active");
+                if(menuLinks[j].getAttribute("href") == "#" + current){
+                    menuLinks[j].classList.add("active");
+                }
+            }
+        });
+    </script>
+</body>
+</html>
